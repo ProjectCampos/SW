@@ -1,0 +1,8 @@
+# Saidas de build do .NET
+[Bb]in/
+[Oo]bj/
+
+# Arquivos do Visual Studio
+.vs/
+*.user
+*.suo
